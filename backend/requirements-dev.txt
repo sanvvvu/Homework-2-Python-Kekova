@@ -1,0 +1,4 @@
+-r requirements.txt
+-r requirements-client.txt
+pytest>=8.3,<10
+pycodestyle>=2.12,<3
