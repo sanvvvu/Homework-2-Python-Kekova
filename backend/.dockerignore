@@ -1,0 +1,12 @@
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+data
+downloads
+tests
+client.py
+README.md
+requirements-client.txt
+requirements-dev.txt
